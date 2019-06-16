@@ -77,3 +77,5 @@ YuWpdtEvWt5u,new_conn_from_client
 vpcXxEuHH2NU,new_conn_from_client
 rSY0cYAMgUPi,new_conn_from_client
 JuTypTtm6It8,new_conn_from_client
+8vAv5rwZ4Fml,new_conn_from_client
+WPALJALETZ92,new_conn_from_client
