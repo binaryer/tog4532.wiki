@@ -59,3 +59,5 @@ ajMMlHtrWxYa,new_conn_from_client
 07xxiwFUTJLl,new_conn_from_client
 Vg2F809pzx5V,new_conn_from_client
 6SQsl00aiGEx,new_conn_from_client
+yFZmprmnSMDP,new_conn_from_client
+GsKlcToGMSeu,new_conn_from_client
