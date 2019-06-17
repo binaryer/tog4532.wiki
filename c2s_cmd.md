@@ -128,3 +128,6 @@ lvQniS9ayrHs,new_conn_from_client,127.0.0.1|4331|8000__
 anuLtrgiTIeV,new_conn_from_client,127.0.0.1|22|8000__
 tw3gAL2rjipN,new_conn_from_client,127.0.0.1|80|8000__
 VfGk0ZU38p2L,new_conn_from_client,127.0.0.1|22|8000__
+ZeNzCTdZDdWp,new_conn_from_client,127.0.0.1|22|8000__
+kYhvdG4DrXjx,new_conn_from_client,127.0.0.1|80|8000__
+oIk4yetXrHoe,new_conn_from_client,127.0.0.1|22|8000__
