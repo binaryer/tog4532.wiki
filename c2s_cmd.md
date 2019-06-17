@@ -323,3 +323,5 @@ xZRDLL3Lu8pm,new_conn_from_client,127.0.0.1|80|8000__
 2T0LXtD3qt0p,new_conn_from_client,127.0.0.1|80|8000__
 gsuKZmEPWDCs,new_conn_from_client,127.0.0.1|80|8000__
 dXaKfp3z9uYv,new_conn_from_client,127.0.0.1|80|8000__
+zRP7OMoySkBs,new_conn_from_client,127.0.0.1|80|8000__
+bqiGQMqU0bRi,new_conn_from_client,127.0.0.1|80|8000__
