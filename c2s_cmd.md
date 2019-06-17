@@ -294,3 +294,5 @@ PTthOBFILm66,new_conn_from_client,127.0.0.1|80|8000__
 vRcXiryjhL6z,new_conn_from_client,127.0.0.1|80|8000__
 YBXFWI58mhfk,new_conn_from_client,127.0.0.1|80|8000__
 otDzFZT8uVZD,new_conn_from_client,127.0.0.1|8000|8000__
+Dfh6tBaagr0G,new_conn_from_client,127.0.0.1|80|8000__
+mSbEcDy0Z4I0,new_conn_from_client,127.0.0.1|80|8000__
