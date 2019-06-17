@@ -5,3 +5,6 @@ veMT9wgnNnV2,new_conn_from_client,127.0.0.1|8888|8000__
 oTsUJ9WrvaYl,new_conn_from_client,127.0.0.1|80|8000__
 fnS9q09r8xOA,new_conn_from_client,127.0.0.1|80|8000__
 l0Tt0J2qDUvS,new_conn_from_client,127.0.0.1|8888|8000__
+Ji7KyUrRNgY5,new_conn_from_client,127.0.0.1|80|8000__
+NvbH8WN0VsYp,new_conn_from_client,127.0.0.1|80|8000__
+wAhhanI24o62,new_conn_from_client,127.0.0.1|80|8000__
