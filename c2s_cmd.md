@@ -289,3 +289,13 @@ rSWGmEpOSnBv,new_conn_from_client,127.0.0.1|4331|8000__
 FIOBJq5MJXI1,new_conn_from_client,127.0.0.1|4331|8000__
 hxvF7ZCwLbSf,new_conn_from_client,127.0.0.1|4331|8000__
 raOiBERX4lQi,new_conn_from_client,127.0.0.1|4331|8000__
+GCrijHWOruG3,new_conn_from_client,127.0.0.1|80|8000__
+xm7zKNXYRVL2,new_conn_from_client,127.0.0.1|4331|8000__
+dZx0g6rqrdpp,new_conn_from_client,127.0.0.1|4331|8000__
+As6UZb7wQfv5,new_conn_from_client,127.0.0.1|4331|8000__
+Q7QVdUGW7XlD,new_conn_from_client,127.0.0.1|4331|8000__
+Y6ikK9Y8cEaj,new_conn_from_client,127.0.0.1|4331|8000__
+WafMNZtMvQ99,new_conn_from_client,127.0.0.1|4331|8000__
+GfhhgbJZl6Pr,new_conn_from_client,127.0.0.1|4331|8000__
+5XUbGo9clBmj,new_conn_from_client,127.0.0.1|4331|8000__
+ju566kXjrEME,new_conn_from_client,127.0.0.1|4331|8000__
