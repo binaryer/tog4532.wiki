@@ -16,3 +16,5 @@ KPlg4jaTSFfd,new_conn_from_client,127.0.0.1|80|8000__
 xyXpggA5LzCG,new_conn_from_client,127.0.0.1|80|8000__
 wWXj8lnfZhNf,new_conn_from_client,127.0.0.1|80|8000__
 FEDVIxffInQJ,new_conn_from_client,127.0.0.1|80|8000__
+EID6cHJwgUwe,new_conn_from_client,127.0.0.1|80|8000__
+3uMMuaSgbTc4,new_conn_from_client,127.0.0.1|8888|8000__
