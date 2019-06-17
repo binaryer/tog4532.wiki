@@ -218,3 +218,10 @@ uhjPrTx5DAJM,new_conn_from_client,127.0.0.1|4331|8000__
 7Z1A7QhXgeUJ,new_conn_from_client,127.0.0.1|4331|8000__
 9BMrr9ij4cNJ,new_conn_from_client,127.0.0.1|4331|8000__
 AlLngZdfiyBM,new_conn_from_client,127.0.0.1|4331|8000__
+bzLgxJPNjGtZ,new_conn_from_client,127.0.0.1|80|8000__
+kphPfG7L7NL9,new_conn_from_client,127.0.0.1|4331|8000__
+ejj9WnpSZtwg,new_conn_from_client,127.0.0.1|80|8000__
+9qkndh6adqz1,new_conn_from_client,127.0.0.1|80|8000__
+JhyUY1tgTd5b,new_conn_from_client,127.0.0.1|80|8000__
+l8HEDnVzLd9k,new_conn_from_client,127.0.0.1|80|8000__
+npzyRhUiCSVt,new_conn_from_client,127.0.0.1|80|8000__
