@@ -120,3 +120,5 @@ kUntPLBjmmqr,new_conn_from_client,127.0.0.1|8000|8000__
 OH4lB6HH9dfU,new_conn_from_client,127.0.0.1|80|8000__
 zeVjEUgQlw0d,new_conn_from_client,127.0.0.1|22|8000__
 iYjMNzPugEEG,new_conn_from_client,127.0.0.1|22|8000__
+QimCwiU1OLhS,new_conn_from_client,127.0.0.1|22|8000__
+hEKuYU49C8qN,new_conn_from_client,127.0.0.1|80|8000__
