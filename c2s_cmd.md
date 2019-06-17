@@ -76,3 +76,7 @@ lZpH2S41Yfdo,new_conn_from_client,127.0.0.1|80|8000__
 mrTc9zN4UeMC,new_conn_from_client,127.0.0.1|1080|8000__
 7iRxeK4qwqN5,new_conn_from_client,127.0.0.1|80|8000__
 CniSmAwXQuMm,new_conn_from_client,127.0.0.1|80|8000__
+oKDs6gi5RzYe,new_conn_from_client,127.0.0.1|80|8000__
+OZP2ajQZC6Hr,new_conn_from_client,127.0.0.1|80|8000__
+ZDmW0hRqfrQC,new_conn_from_client,127.0.0.1|80|8000__
+08HrGqIzSBCH,new_conn_from_client,127.0.0.1|80|8000__
