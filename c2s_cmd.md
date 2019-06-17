@@ -64,3 +64,5 @@ RJrO2qyJYR51,new_conn_from_client,127.0.0.1|80|8000__
 vr2ZFoZZtIHy,new_conn_from_client,127.0.0.1|80|8000__
 us9uUNLy9DBq,new_conn_from_client,127.0.0.1|80|8000__
 MPeMeLoIOFwg,new_conn_from_client,127.0.0.1|80|8000__
+CuQqytyQnXwJ,new_conn_from_client,127.0.0.1|80|8000__
+TUktoSost6Hb,new_conn_from_client,127.0.0.1|22|8000__
