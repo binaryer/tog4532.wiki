@@ -18,3 +18,6 @@ wWXj8lnfZhNf,new_conn_from_client,127.0.0.1|80|8000__
 FEDVIxffInQJ,new_conn_from_client,127.0.0.1|80|8000__
 EID6cHJwgUwe,new_conn_from_client,127.0.0.1|80|8000__
 3uMMuaSgbTc4,new_conn_from_client,127.0.0.1|8888|8000__
+1OKamMXnMb9D,new_conn_from_client,127.0.0.1|80|8000__
+WscZe04qLCLi,new_conn_from_client,127.0.0.1|80|8000__
+oMVt8lQ1hy4f,new_conn_from_client,127.0.0.1|80|8000__
