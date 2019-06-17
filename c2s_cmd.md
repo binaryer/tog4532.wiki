@@ -50,3 +50,5 @@ TGYb3Fbc9gTk,new_conn_from_client,127.0.0.1|8888|8000__
 t9Vzaqr2kdUB,new_conn_from_client,127.0.0.1|8888|8000__
 4m4ydP6ua8Q2,new_conn_from_client,127.0.0.1|8888|8000__
 BBn4kqimlS5t,new_conn_from_client,127.0.0.1|8000|8000__
+x6HTwyDTXpQq,new_conn_from_client,127.0.0.1|80|8000__
+FvnwHOa72jsP,new_conn_from_client,127.0.0.1|80|8000__
