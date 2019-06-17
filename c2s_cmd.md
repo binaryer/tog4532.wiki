@@ -27,3 +27,5 @@ gHXYHBLvRJeg,new_conn_from_client,127.0.0.1|80|8000__
 wJUYStYbOOzA,new_conn_from_client,127.0.0.1|80|8000__
 JnIX9BVp6CUt,new_conn_from_client,127.0.0.1|80|8000__
 tc71gOe9jOc5,new_conn_from_client,127.0.0.1|80|8000__
+3ZuXJDCi4T4k,new_conn_from_client,127.0.0.1|80|8000__
+GuoRqRvePhxJ,new_conn_from_client,127.0.0.1|80|8000__
