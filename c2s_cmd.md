@@ -131,3 +131,5 @@ VfGk0ZU38p2L,new_conn_from_client,127.0.0.1|22|8000__
 ZeNzCTdZDdWp,new_conn_from_client,127.0.0.1|22|8000__
 kYhvdG4DrXjx,new_conn_from_client,127.0.0.1|80|8000__
 oIk4yetXrHoe,new_conn_from_client,127.0.0.1|22|8000__
+322DTCfuL49q,new_conn_from_client,127.0.0.1|80|8000__
+D09yULG7xcLH,new_conn_from_client,127.0.0.1|80|8000__
