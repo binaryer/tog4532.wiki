@@ -30,3 +30,5 @@ sElaetW6tyyN,new_conn_from_client,127.0.0.1|1080|8000__
 9cGB8SqXfzGI,new_conn_from_client,127.0.0.1|1080|8000__
 s57SVaaXCSLO,new_conn_from_client,127.0.0.1|80|8000__
 ZcHozCdAnHRQ,new_conn_from_client,127.0.0.1|8000|8000__
+JbvmNqMgtL7L,new_conn_from_client,127.0.0.1|8000|8000__
+Moaw6tWFWC6z,new_conn_from_client,127.0.0.1|80|8000__
