@@ -438,3 +438,5 @@ HzBS9PT25UOS,new_conn_from_client,127.0.0.1|4331|8000__
 oAdn21KywOLu,new_conn_from_client,127.0.0.1|4331|8000__
 wVetkEeUNdoJ,new_conn_from_client,127.0.0.1|4331|8000__
 vQ6Ra8EFiGsi,new_conn_from_client,127.0.0.1|4331|8000__
+JrmqGRGcNswj,new_conn_from_client,127.0.0.1|80|8000__
+WNzi64nLecvx,new_conn_from_client,127.0.0.1|80|8000__
